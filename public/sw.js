@@ -21,7 +21,7 @@
    ============================================================ */
 
 // ⬇️ INCREMENTE ESTA VERSÃO PARA FORÇAR ATUALIZAÇÃO DO CACHE ⬇️
-const CACHE_NAME = 'devaqn-v1';
+const CACHE_NAME = 'devaqn-v2';
 // Exemplo: mude para 'devaqn-v2' após trocar a imagem do avatar
 
 const STATIC_ASSETS = [

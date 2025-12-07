@@ -66,7 +66,7 @@ const ProfileCard = () => {
         <AvatarRing>
           {/* ⬇️ SUBSTITUA AQUI - Troque o src pela sua imagem ⬇️ */}
           <img
-            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face"
+            src="public/assets/avatar.jpg"
             alt="Foto de perfil"
             className="w-20 h-20 xs:w-24 xs:h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-cover"
             /* Fallback: se a imagem falhar, descomente a linha abaixo */
@@ -109,7 +109,7 @@ const ProfileCard = () => {
         <div className="animate-fade-in-up stagger-3">
           {/* ⬇️ SUBSTITUA PELA SUA URL DO GITHUB ⬇️ */}
           <LinkButton
-            href="https://github.com/exemplo"
+            href="https://github.com/devaqn"
             icon={Github}
             label="GitHub"
           />
@@ -118,7 +118,7 @@ const ProfileCard = () => {
         <div className="animate-fade-in-up stagger-4">
           {/* ⬇️ SUBSTITUA PELO SEU EMAIL ⬇️ */}
           <LinkButton
-            href="mailto:exemplo@gmail.com"
+            href="pedromiguelaqn@gmail.com"
             icon={Mail}
             label="E-mail"
           />
@@ -127,7 +127,7 @@ const ProfileCard = () => {
         <div className="animate-fade-in-up stagger-5">
           {/* ⬇️ SUBSTITUA PELO SEU WHATSAPP ⬇️ */}
           <LinkButton
-            href="https://wa.me/5511999999999"
+            href="https://wa.me/5581998191625"
             icon={MessageCircle}
             label="WhatsApp"
           />
@@ -136,7 +136,7 @@ const ProfileCard = () => {
         <div className="animate-fade-in-up stagger-6">
           {/* ⬇️ SUBSTITUA PELO SEU INSTAGRAM ⬇️ */}
           <LinkButton
-            href="https://instagram.com/exemplo"
+            href="https://instagram.com/pedromiguel.aqn"
             icon={Instagram}
             label="Instagram"
           />
