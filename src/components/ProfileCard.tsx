@@ -27,50 +27,42 @@ const ProfileCard = () => {
       }}
     >
       {/* ============================================================
-          SUBSTITUA AQUI PELO CAMINHO DA SUA IMAGEM
+          📌 COMO TROCAR A FOTO DE PERFIL
           ============================================================
           
-          📁 ONDE COLOCAR SUA IMAGEM:
-          Coloque sua foto na pasta: public/assets/
-          Exemplo: public/assets/minha-foto.jpg
+          1. Coloque sua imagem em: public/assets/avatar.jpg
+             - Substitua o arquivo existente OU renomeie sua foto para avatar.jpg
           
-          📐 ESPECIFICAÇÕES RECOMENDADAS:
-          - Formato: JPG, PNG ou WebP
-          - Tamanho: 400×400 px (ou 800×800 para retina)
-          - Proporção: 1:1 (quadrada)
-          - Compressão: ~80% para JPG
+          2. ESPECIFICAÇÕES RECOMENDADAS:
+             - Formato: JPG, PNG ou WebP
+             - Tamanho: 400×400 px (ou maior para retina)
+             - Proporção: 1:1 (quadrada)
           
-          🔧 MÉTODO A - Troca simples (arquivo local):
-          <img
-            src="/assets/minha-foto.jpg"
-            alt="Foto de perfil"
-            className="w-20 h-20 xs:w-24 xs:h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-cover"
-          />
+          3. Para retina, adicione também: public/assets/avatar@2x.jpg (800×800 px)
+             E use srcSet conforme exemplo abaixo
           
-          🔧 MÉTODO B - Com srcset para retina:
-          <img
-            src="/assets/avatar@1x.jpg"
-            srcSet="/assets/avatar@1x.jpg 1x, /assets/avatar@2x.jpg 2x"
-            alt="Foto de perfil"
-            className="w-20 h-20 xs:w-24 xs:h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-cover"
-          />
+          4. COMO TESTAR:
+             - Salve o arquivo e atualize a página (Ctrl+Shift+R ou Cmd+Shift+R)
+             - Limpe o cache se necessário: DevTools → Application → Clear Storage
           
-          🔧 MÉTODO C - URL externa (como está agora):
-          Basta trocar a URL abaixo pela sua imagem hospedada
-          
-          📱 PWA/CACHE: Se a imagem não atualizar, veja README-change-avatar.md
+          5. EXEMPLO COM RETINA:
+             <img
+               src="/assets/avatar.jpg"
+               srcSet="/assets/avatar.jpg 1x, /assets/avatar@2x.jpg 2x"
+               alt="Foto de perfil"
+               ...
+             />
           ============================================================ */}
       
       {/* Avatar Section */}
       <div className="flex flex-col items-center mb-5 xs:mb-6 sm:mb-8 animate-fade-in-up stagger-1">
         <AvatarRing>
-          {/* ⬇️ SUBSTITUA AQUI - Troque o src pela sua imagem ⬇️ */}
+          {/* ⬇️ SUBSTITUA AQUI - Para trocar a foto, substitua o arquivo public/assets/avatar.jpg ⬇️ */}
           <img
-            src="./public/assets/avatar.jpg"
+            src="/assets/avatar.jpg"
+            srcSet="/assets/avatar.jpg 1x, /assets/avatar@2x.jpg 2x"
             alt="Foto de perfil"
             className="w-20 h-20 xs:w-24 xs:h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-cover"
-            /* Fallback: se a imagem falhar, descomente a linha abaixo */
-            /* onError={(e) => { e.currentTarget.src = '/assets/fallback.svg'; }} */
           />
         </AvatarRing>
       </div>
