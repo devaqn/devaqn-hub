@@ -11,7 +11,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Devaqn" />
 
-    <link rel="manifest" href="/manifest.json" />
+    <!-- Ícone do app -->
     <link rel="apple-touch-icon" href="/pwa-192x192.png" />
 
     <meta property="og:title" content="Devaqn | Desenvolvedor FullStack & UI/UX" />
@@ -29,12 +29,6 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <script>
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('/sw.js');
-        });
-      }
-    </script>
+    <!-- PWA REMOVIDO - Site agora funciona como página normal -->
   </body>
 </html>
