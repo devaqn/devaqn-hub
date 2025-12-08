@@ -4,9 +4,9 @@ export const useTheme = () => {
   const [isDark, setIsDark] = useState(() => {
     if (typeof window !== "undefined") {
       const stored = localStorage.getItem("theme");
-      return stored ? stored === "dark" : true; // Default to dark
+      return stored ? stored === "dark" : false; // Default to LIGHT theme
     }
-    return true;
+    return false;
   });
 
   useEffect(() => {
