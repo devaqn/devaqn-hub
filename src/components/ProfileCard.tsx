@@ -119,7 +119,7 @@ const ProfileCard = () => {
         <div className="animate-fade-in-up stagger-5">
           {/* ⬇️ SUBSTITUA PELO SEU WHATSAPP ⬇️ */}
           <LinkButton
-            href="https://wa.me/5581998191625"
+            href="https://wa.me/5581997796004"
             icon={MessageCircle}
             label="WhatsApp"
           />
