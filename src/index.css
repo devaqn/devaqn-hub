@@ -372,6 +372,7 @@
   .stagger-4 { animation-delay: 0.45s; }
   .stagger-5 { animation-delay: 0.55s; }
   .stagger-6 { animation-delay: 0.65s; }
+  .stagger-7 { animation-delay: 0.75s; }
 
   /* Smooth scale on hover for interactive elements */
   .hover-lift {

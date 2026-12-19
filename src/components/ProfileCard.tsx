@@ -1,4 +1,4 @@
-import { Github, Mail, MessageCircle, Instagram } from "lucide-react";
+import { Github, Mail, MessageCircle, Instagram, Globe } from "lucide-react";
 import { useRef } from "react";
 import LinkButton from "./LinkButton";
 import AvatarRing from "./AvatarRing";
@@ -99,6 +99,14 @@ const ProfileCard = () => {
       {/* Links Section */}
       <div className="space-y-2 xs:space-y-2.5 sm:space-y-3">
         <div className="animate-fade-in-up stagger-3">
+          <LinkButton
+            href="https://devaqn.site"
+            icon={Globe}
+            label="Portfólio"
+          />
+        </div>
+
+        <div className="animate-fade-in-up stagger-4">
           {/* ⬇️ SUBSTITUA PELA SUA URL DO GITHUB ⬇️ */}
           <LinkButton
             href="https://github.com/devaqn"
@@ -107,7 +115,7 @@ const ProfileCard = () => {
           />
         </div>
         
-        <div className="animate-fade-in-up stagger-4">
+        <div className="animate-fade-in-up stagger-5">
           {/* ⬇️ SUBSTITUA PELO SEU EMAIL ⬇️ */}
           <LinkButton
             href="pedromiguelaqn@gmail.com"
@@ -116,7 +124,7 @@ const ProfileCard = () => {
           />
         </div>
         
-        <div className="animate-fade-in-up stagger-5">
+        <div className="animate-fade-in-up stagger-6">
           {/* ⬇️ SUBSTITUA PELO SEU WHATSAPP ⬇️ */}
           <LinkButton
             href="https://wa.me/5581997796004"
@@ -125,7 +133,7 @@ const ProfileCard = () => {
           />
         </div>
         
-        <div className="animate-fade-in-up stagger-6">
+        <div className="animate-fade-in-up stagger-7">
           {/* ⬇️ SUBSTITUA PELO SEU INSTAGRAM ⬇️ */}
           <LinkButton
             href="https://instagram.com/pedromiguel.aqn"
